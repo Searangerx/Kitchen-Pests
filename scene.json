@@ -1,0 +1,124 @@
+{
+  "ecs7": true,
+  "runtimeVersion": "7",
+  "display": {
+    "title": "Kitchen Pests",
+    "description": "You're a tiny human in a giant mouse chef's kitchen. Sneak past him, rig his kitchen against him and make him give up before the clock runs out. Solo or co-op, about 5 minutes.",
+    "favicon": "favicon_asset",
+    "navmapThumbnail": "assets/images/cartoon_kitchen_pests_chaos.png"
+  },
+  "owner": "",
+  "contact": {
+    "name": "Searanger",
+    "email": ""
+  },
+  "main": "bin/index.js",
+  "tags": [
+    "game",
+    "boss fight",
+    "stealth",
+    "co-op"
+  ],
+  "scene": {
+    "base": "0,0",
+    "parcels": [
+      "0,0",
+      "1,0",
+      "2,0",
+      "3,0",
+      "4,0",
+      "5,0",
+      "6,0",
+      "7,0",
+      "8,0",
+      "0,1",
+      "1,1",
+      "2,1",
+      "3,1",
+      "4,1",
+      "5,1",
+      "6,1",
+      "7,1",
+      "8,1",
+      "0,2",
+      "1,2",
+      "2,2",
+      "3,2",
+      "4,2",
+      "5,2",
+      "6,2",
+      "7,2",
+      "8,2",
+      "0,3",
+      "1,3",
+      "2,3",
+      "3,3",
+      "4,3",
+      "5,3",
+      "6,3",
+      "7,3",
+      "8,3",
+      "0,4",
+      "1,4",
+      "2,4",
+      "3,4",
+      "4,4",
+      "5,4",
+      "6,4",
+      "7,4",
+      "8,4",
+      "0,5",
+      "1,5",
+      "2,5",
+      "3,5",
+      "4,5",
+      "5,5",
+      "6,5",
+      "7,5",
+      "8,5"
+    ]
+  },
+  "spawnPoints": [
+    {
+      "name": "SpawnArea1",
+      "default": true,
+      "position": {
+        "x": [
+          58,
+          62
+        ],
+        "y": [
+          0.30000001192092896,
+          0.30000001192092896
+        ],
+        "z": [
+          18,
+          22
+        ]
+      },
+      "cameraTarget": {
+        "x": 60,
+        "y": 8,
+        "z": 48
+      }
+    }
+  ],
+  "requiredPermissions": [
+    "ALLOW_TO_TRIGGER_AVATAR_EMOTE",
+    "ALLOW_TO_MOVE_PLAYER_INSIDE_SCENE"
+  ],
+  "featureToggles": {
+    "voiceChat": "enabled",
+    "portableExperiences": "enabled",
+    "nearbyVoiceChat": "enabled"
+  },
+  "worldConfiguration": {
+    "name": "rgl5.dcl.eth"
+  },
+  "rating": "A",
+  "skyboxConfig": {
+    "transitionMode": 0
+  },
+  "authoritativeMultiplayer": true,
+  "landscapeTerrain": true
+}

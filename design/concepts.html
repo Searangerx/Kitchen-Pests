@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boss Fight Concepts</title>
+<style>
+:root{--bg:#f6f3ee;--sheet:#fffdf9;--ink:#24211d;--muted:#6b645a;--line:#e3ddd2;--accent:#b4462b;--chip:#f1e7dc}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171513;--sheet:#211e1b;--ink:#ece6dc;--muted:#a59d90;--line:#36312b;--accent:#e9805f;--chip:#2c2722}}
+:root[data-theme="dark"]{--bg:#171513;--sheet:#211e1b;--ink:#ece6dc;--muted:#a59d90;--line:#36312b;--accent:#e9805f;--chip:#2c2722}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Iowan Old Style",serif}
+.sheet{max-width:1150px;margin:32px auto;background:var(--sheet);border:1px solid var(--line);border-radius:10px;padding:48px}
+header p{color:var(--muted);margin:.2em 0 0}
+h1{font-size:1.9rem;margin:0}
+nav{display:flex;gap:8px;margin:28px 0 8px;flex-wrap:wrap}
+nav button{font:600 14px/1 system-ui,sans-serif;border:1px solid var(--line);background:var(--chip);color:var(--ink);padding:9px 14px;border-radius:999px;cursor:pointer}
+nav button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+section[hidden]{display:none}
+article{padding:22px 0;border-top:1px solid var(--line)}
+article:first-child{border-top:0}
+h2{font-size:1.35rem;margin:0 0 .3em}
+h2 small{font:500 13px system-ui,sans-serif;color:var(--muted);margin-left:8px}
+p{margin:.5em 0}
+.risk{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font:15px/1.45 system-ui,sans-serif}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+.note{font:14px/1.5 system-ui,sans-serif;color:var(--muted);background:var(--chip);padding:12px 14px;border-radius:8px;margin-top:18px}
+@media (max-width:640px){.sheet{margin:0;border-radius:0;border-left:0;border-right:0;padding:24px 16px}table{font-size:13px}th,td{padding:8px 4px}}
+</style>
+</head>
+<body>
+<main class="sheet">
+<header>
+<h1>Game Over 2026: boss fight concepts</h1>
+<p><b>Chosen: Kitchen Pests</b>, developed further with stealth and mischief chains. The current design is in <a href="gdd.md">gdd.md</a>. This page is the original menu, kept for history; the questions on it were open <i>at the time of the menu</i>.</p>
+<p>Revised: every concept keeps the player's own avatar. "Tiny" means the world is built huge. Each brief now ends with a Decentraland fit check.</p>
+</header>
+<nav role="tablist">
+<button role="tab" aria-selected="true" data-tab="briefs">Briefs</button>
+<button role="tab" aria-selected="false" data-tab="compare">Comparison &amp; jam notes</button>
+</nav>
+
+<section id="briefs">
+<article>
+<h2>Kitchen Pests <small>your seed, tightened</small></h2>
+<p><b>Idea:</b> you're a mouse in a giant kitchen, and the chef wants you gone. <b>Episode:</b> the chef bellows "Stay AWAY from my stove!" A burner knob glows. You run over and press it, and the burner turns red. You stand next to it, the chef spots you and winds up, and his fist's shadow grows on the counter. You scurry off, the fist lands on the hot burner, and he howls and hops around blowing on his hand. <b>Loop:</b> the chef's threat reveals the trap → you switch it on → you stand in the target as bait → you dodge → he's hurt, and the next trap opens up (stove → blender → sink sprayer). After the third hit he slips on his own soap and crashes down.</p>
+<p><b>Different because:</b> the player outsmarts the boss rather than fighting him. <span class="risk"><b>Main risk:</b> baiting needs the chef to aim at the player reliably; this is the biggest set to build.</span></p>
+<p><b>Decentraland fit: good.</b> The avatar is unchanged and the kitchen is built huge. Traps are "press nearby" actions plus standing zones. The fist slam is an authored animation aimed at the player, with a shadow warning. A hit is a knockback push and a lost heart. Drop free combining.</p>
+</article>
+<article>
+<h2>Lights Out</h2>
+<p><b>Idea:</b> you're toy-sized in a giant child's bedroom at night (your own avatar; the room is huge), and the Monster Under the Bed is the boss. Light burns it. <b>Episode:</b> the room goes dark and two eyes open under the bed. Across the floor a lamp glows faintly. A tentacle's shadow sweeps toward you. You dash to the lamp and press it, light floods the room, and the monster shrieks and shrinks back. <b>Loop:</b> the monster breaks one light and hunts you → you reach the next one (lamp → night light → flashlight → open the curtains at sunrise for the finale). In the ending, sunlight reveals the "monster" was a pile of laundry and a lost sock.</p>
+<p><b>Different because:</b> it's the simplest action of all (run, press) and the strongest mood; cute-spooky, not scary. <span class="risk"><b>Main risk:</b> dark scenes must stay readable on weak computers and phones; the scene has a limit on lights.</span></p>
+<p><b>Decentraland fit: risky.</b> The core depends on darkness and real lights, which is the least certain area: full darkness isn't guaranteed, at most 8 lights, and some graphics settings turn lights off. It needs glowing materials as a backup cue and an early test on a low-end setting.</p>
+</article>
+<article>
+<h2>The Final Round</h2>
+<p><b>Idea:</b> a TV game show called <i>Game Over!</i> The host is a giant, glitzy robot presenter, and you're the last contestant standing. <b>Episode:</b> the host booms a silly question ("What's heavier: a ton of feathers or a ton of bricks?"). Three colored platforms light up and you run onto one. Wrong platforms drop into a foam pit with confetti. A right answer fires a spotlight cannon at the host and his hairpiece flies off. Between questions comes a "bonus round": giant dice roll at you and you dodge them. <b>Loop:</b> spoken question → stand on your answer → the host is hit or you lose a life → he gets angrier and the platforms start moving.</p>
+<p><b>Different because:</b> everyone already knows how a quiz show works, and it leans hardest on voice acting. <span class="risk"><b>Main risk:</b> judges may score a quiz lower on "Boss Mechanics" than a fight; the dodge rounds have to carry the action.</span></p>
+<p><b>Decentraland fit: very good.</b> Standing on a platform is a zone check. Trapdoors and rolling dice are authored movement. The host is one animated model with voice clips. Answers should be pictures or one big word.</p>
+</article>
+<article>
+<h2>Snowball Showdown</h2>
+<p><b>Idea:</b> a cranky giant yeti on a mountaintop, and you're in a snowball fight with him. <b>Episode:</b> the yeti scoops up snow and a blue ring appears where it will land, so you step out. The snowball bursts into glowing chunks. You click one to pick it up. The yeti throws back his head to roar, which is your moment. You click again, the shot flies true (it aims itself), and the yeti sneezes. <b>Loop:</b> dodge → grab → throw while he's open. In phase 2 he rolls giant snowballs, and in phase 3 he starts an avalanche. In the ending he catches a cold and sneezes himself off the mountain, or makes friends when you give him a scarf.</p>
+<p><b>Different because:</b> the most classic, readable boss fight, built around one big expressive creature, which suits your animation strength. <span class="risk"><b>Main risk:</b> how picking up and throwing feels in Decentraland is untested.</span></p>
+<p><b>Decentraland fit: medium.</b> Carrying works by attaching the snowball to the avatar's hand. There's no item physics, so the throw is an authored arc that homes in on the yeti. A short pick-up-and-throw test would settle how it feels.</p>
+</article>
+<article>
+<h2>The Bath Duck Rebellion <small>wildcard</small></h2>
+<p><b>Idea:</b> you're tiny, stranded in a giant overflowing bathtub full of rubber ducks, and the boss is a giant, furious bath sponge king who wants to scrub the tub clean of ducks. <b>Episode:</b> the sponge king rises from the bubbles, bellowing "You ducks have SQUEAKED your last!" The water level rises and falls with his attacks. You hop between floating soap bars and pull a glowing plug chain, and the whirlpool drags him toward the drain. <b>Loop:</b> ride the moving water → reach the glowing weak spot (plug chain, hot tap, shower head) → the boss is pulled, scalded or soaked heavy. He finally squeezes himself dry into a tiny crumb.</p>
+<p><b>Different because:</b> the arena itself moves (rising water, floating platforms). <span class="risk"><b>Main risk:</b> moving platforms are hard for beginners, and the water effects add technical cost.</span></p>
+<p><b>Decentraland fit: poor.</b> It leans on the riskiest things for beginners and the engine: jumping between moving platforms (which behave differently on phones) and there's no swimming. Suggest parking it.</p>
+</article>
+</section>
+
+<section id="compare" hidden>
+<table>
+<thead><tr><th>Concept</th><th>What the player does</th><th>Beginner fit</th><th>Voice acting use</th><th>Build size</th><th>Biggest unknown</th></tr></thead>
+<tbody>
+<tr><td>Kitchen Pests</td><td>Switch on a trap, bait, dodge</td><td>Good if the traps come in a fixed order</td><td>Threats double as hints</td><td>Large (whole kitchen)</td><td>Reliable baiting</td></tr>
+<tr><td>Lights Out</td><td>Run to a light, press it</td><td>Very simple</td><td>Monster growls, a child's voice for the ending</td><td>Medium (one room)</td><td>Readability in the dark</td></tr>
+<tr><td>The Final Round</td><td>Stand on an answer, dodge</td><td>Very familiar format</td><td>Highest: the host talks all the time</td><td>Medium (studio set)</td><td>Whether it scores as a "fight"</td></tr>
+<tr><td>Snowball Showdown</td><td>Dodge, pick up, throw</td><td>Familiar action; aiming is assisted</td><td>Yeti grumbles, a narrator</td><td>Small set, one big creature</td><td>How pick-up and throw feel</td></tr>
+<tr><td>Bath Duck Rebellion</td><td>Hop platforms, pull switches</td><td>Weakest: jumping is hard for beginners</td><td>Pompous sponge king</td><td>Medium plus water effects</td><td>Moving platforms</td></tr>
+</tbody>
+</table>
+<div class="note">
+<p><b>Shared by every brief:</b> about 45 s onboarding, about 3 min fight, about 30 s ending (targets, not measured). Controls are walking, jumping and one button. The boss's voice gives the instructions so nobody has to read.</p>
+<p><b>Decentraland: well supported.</b> Walking and jumping, "press nearby" or click actions, standing zones, warning shadows and rings, authored object movement, animated GLB bosses, knockback pushes, respawn teleports, voice clips and a simple health display. Health, damage and boss phases are logic we write ourselves.</p>
+<p><b>Decentraland: risky or not established.</b> Item physics, precise platforming, mouse aiming (no phone equivalent), full darkness, free combining or inventories, and bosses that path around obstacles. On phones (v1.15), chained tween sequences are missing.</p>
+<p><b>Status at the time of the menu:</b> agent proposals, none researched or prototyped. Kitchen Pests was chosen afterwards; see <a href="gdd.md">gdd.md</a>.</p>
+</div>
+</section>
+</main>
+<script>
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));
+ document.querySelectorAll('main > section').forEach(s=>s.hidden=s.id!==b.dataset.tab);
+}));
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+// The roof survivor's diary (roof easter egg): an order pad left open on the frisbee table.
+// Read in-world by pressing E on "Roof Diary" (./roof.ts); the page shown first is random, then E / F turn pages.
+// Keep entries short (they're drawn on one paper card, ~320 characters at most) and in the world's rules: humans are
+// the vermin, the chef is a giant mouse, a caught human gets carried to the dish-pit window and tossed into the alley.
+// The diary may joke about the kitchen, but never spells out how a trap pays off (same rule as the narrator).
+export type DiaryPage = { day: string; text: string }
+
+export const DIARY: DiaryPage[] = [
+  { day: 'Day 1', text: 'Got thrown out of the window again. Landed in the bin again. Decided: no more bin. Climbed the fire escape instead. There is a ROOF up here. Nobody told me there was a roof.' },
+  { day: 'Day 2', text: 'Built a tent out of a folded menu. It says "SOUP OF THE DAY" on the inside. I read it to myself at night. It is always the same soup.' },
+  { day: 'Day 3', text: 'Found a tennis ball. It is now a chair. I have named it Wilson. No. I have named it Chair.' },
+  { day: 'Day 4', text: 'Something enormous sleeps in the far corner. It hums. It has lights. It is either a pigeon or a very confused helicopter.' },
+  { day: 'Day 5', text: 'It is a pigeon. A METAL pigeon. It opened one eye at me and the eye went "bweeeep". I have decided we are neighbours and not lunch.' },
+  { day: 'Day 6', text: 'Matches, a bottle cap, a crumb of stock cube. Tonight I dine like a king. A very small king. In exile. On a roof.' },
+  { day: 'Day 9', text: 'The big fan hums all day. If you open the little hatch you can see straight down into his kitchen. He sings while he cooks. Badly. In French.' },
+  { day: 'Day 10', text: 'Watched him through the vent for three hours. He tasted the soup forty-one times. Forty-one. Every time he said "magnifique". It was not magnifique. I could smell it.' },
+  { day: 'Day 12', text: 'A paper plane crashed here this morning. No message on it. I checked twice. Then I checked a third time just to be sure. Lonely? Me? No.' },
+  { day: 'Day 13', text: 'Made a flag out of a sticky note and a skewer. Planted it. Claimed the roof in the name of humans everywhere. The pigeon did not object. I think it was asleep.' },
+  { day: 'Day 14', text: 'Rule of the roof: whoever touches the flag is a ROOF RAT. It is the highest honour available. It is the only honour available.' },
+  { day: 'Day 15', text: 'Tried to teach the pigeon to fetch. Threw a twig. It looked at the twig. It looked at me. It added the twig to its nest. I think I lost.' },
+  { day: 'Day 17', text: 'Rain. The tent held. Mostly. The soup of the day is now soggy soup of the day.' },
+  { day: 'Day 18', text: 'Counted the sugar cubes: three. Ate one. Counted again: two. I must be more careful with the counting.' },
+  { day: 'Day 19', text: 'The pigeon\'s head follows me when I walk past. Little jerks, like a clock. Tick. Tick. Tick. Watching. I wave. It does not wave. Wings are not for waving, apparently.' },
+  { day: 'Day 21', text: 'Heard a new human down in the kitchen, sneaking. Brave little thing. Got thrown out the window ten minutes later. Classic. Welcome to the club.' },
+  { day: 'Day 22', text: 'Tip for the newcomers: he sees what is in front of him. He does not see what is under the counter. He does not see what is behind him. He does not see what is on the ROOF.' },
+  { day: 'Day 23', text: 'Tip two: the mouse holes all connect. Pipes, tunnels, little rooms. Somebody small built those long before any of us. I like to think they also had a roof.' },
+  { day: 'Day 25', text: 'Saw him drop a whole tray of eggs today. Through the vent. Best day of my life. I have written it down twice so I never forget. Saw him drop a whole tray of eggs today.' },
+  { day: 'Day 26', text: 'There is a cat in the alley. It is ALWAYS asleep. I have never once seen its eyes. I am not convinced it is a cat. It might be a very patient rug.' },
+  { day: 'Day 28', text: 'Built a table from a frisbee and four corks. Ate dinner at it like a civilised person. Dinner was a cracker. One corner of a cracker.' },
+  { day: 'Day 30', text: 'One month on the roof. Things I miss: beds, chairs that are not balls, being the normal size for things. Things I do not miss: the bin.' },
+  { day: 'Day 31', text: 'The pigeon makes a noise at dawn. Not "coo". More like "COO-UPDATE-INSTALLING". Then it goes back to sleep.' },
+  { day: 'Day 33', text: 'Climbed the fan to see the whole city. It is very big. Everything is very big. I am very not big. Climbed back down.' },
+  { day: 'Day 34', text: 'He keeps a radio by the dish pit. When the music changes he stops whatever he is doing to complain about it. Interesting. Very interesting. Writing that down. Done.' },
+  { day: 'Day 36', text: 'Found a shiny button in the pigeon\'s nest. Also a foil ball, a ring pull and my spoon. MY spoon. I want it back. I will never get it back.' },
+  { day: 'Day 37', text: 'He stood at the window today and shook his fist at the sky. At ME? No. At the weather. Probably the weather. Hid in the tent anyway.' },
+  { day: 'Day 39', text: 'Practised my French from listening down the vent. I can now say "zut alors", "sacré bleu" and something I am fairly sure I should not say.' },
+  { day: 'Day 40', text: 'The fire went out. Struck the last good match. The fire came back. Note to self: find more matches. Note to self: do not go to the stove for matches.' },
+  { day: 'Day 42', text: 'Theory: the pigeon is not a pigeon. The pigeon is a SECRET. Somebody built it for something. Something big. Something with a lot of buildings to stomp on. Theory two: I need more sleep.' },
+  { day: 'Day 43', text: 'The pigeon blinked at me twice. Then it blinked twice again. Morse code? I do not know Morse code. I blinked back. We are now either friends or at war.' },
+  { day: 'Day 45', text: 'Smelled bread from the vent. Real bread. Lay down on the hatch and just breathed for a while. Recommend.' },
+  { day: 'Day 46', text: 'Visitors! Two humans climbed up the fire escape, looked around, said "whoa", and climbed straight back down. Rude. I had made tea. (Hot water. In a bottle cap.)' },
+  { day: 'Day 48', text: 'If you are reading this: hello. Sit by the fire. Touch the flag. Do NOT poke the pigeon. I poked the pigeon. Do not poke the pigeon.' },
+  { day: 'Day 49', text: 'Poked the pigeon again. It said "coo" in a voice like a garage door. I have decided I am brave. Very brave. From a distance.' },
+  { day: 'Day 51', text: 'Wrote a strongly worded letter to the chef on a napkin. Folded it into a plane. Threw it off the roof. It flew beautifully and landed in the bin. Of course it did.' },
+  { day: 'Day 53', text: 'Have started a garden: one lettuce seed in a bottle cap of soil. Watered it with great hope. Nothing yet. Patience. A roof is a long game.' },
+  { day: 'Day 55', text: 'The garden has produced one (1) leaf. I have named it. I will not tell you its name. It is too precious.' },
+  { day: 'Day 56', text: 'The pigeon ate the leaf.' },
+  { day: 'Day 57', text: 'We are at war.' },
+  { day: 'Day 58', text: 'We are not at war. It brought me a twig. I think it was an apology. I put the twig by the fire. We are neighbours again.' },
+  { day: 'Day 60', text: 'Two months. The kitchen below still smells of cheese and ambition. One day we will take it. One day the whole kitchen will be ours. Until then: roof.' },
+  { day: 'Day 61', text: 'Heard him laughing through the vent. A big, warm laugh. Then he dropped his spoon in the soup. Then the laugh stopped. Balance is restored.' },
+  { day: 'Day 63', text: 'Spotted a moth. Normal sized moth. It was the size of a door. We looked at each other with great respect and went our separate ways.' },
+  { day: 'Day 64', text: 'Recipe: one bottle cap. One drop of rainwater. One crumb of whatever fell out of the vent. Stir with a match. Call it soup of the day. It is always the same soup.' },
+  { day: 'Day 66', text: 'The flag fell over in the wind. Put it back. Said a few words. Nobody heard them but the pigeon, and the pigeon was asleep. It still counts.' },
+  { day: 'Day 68', text: 'I could leave. Down the fire escape, out of the alley, away. But then who would keep the diary? Who would watch the pigeon? Who would mind the roof?' },
+  { day: 'Day 70', text: 'Pages running low. If you find this, the roof is yours now. Keep the fire going. Be nice to the pigeon. And go and make that mouse give up. For all of us. Love, the Roof Rat.' }
+]

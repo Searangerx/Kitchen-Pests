@@ -1,0 +1,54 @@
+package-lock.json
+*.js
+node_modules
+bin/
+.DS_Store
+**/.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.editor
+
+# Creator Hub — holds a local connection token, do not commit
+.mcp.json
+
+# Local tool settings
+.claude/settings.local.json
+__pycache__/
+# ---- Big art working files: kept locally, never committed (GitHub's 100 MB file limit) ----
+# Blender, Substance and interchange files
+*.blend
+*.blend1
+*.blend[0-9]
+*.spp
+*.assbin
+*.fbx
+*.npz
+# Substance projects, render output and check captures
+art/**/substance/
+art/**/renders/
+art/**/shots/
+art/chef/capture_check/
+# Mecha Pigeon exports and wearable builds (the scripts, README and concept stay)
+art/pigeon/export/
+art/pigeon/wearable/
+# Voice generation scratch: takes, auditions, clone references (the approved clips ship in assets/Audio/voice)
+art/**/voice/takes/
+art/**/voice/auditions/
+art/**/voice/native/
+art/**/voice/reference/
+art/**/voice/cues/
+
+# ---- Kept out of the public repo (2026-11-26) ----
+# Size-pass and model backups (local safety copies only)
+art/_size_backup_*/
+art/**/backup-*/
+# Agent skills: third-party, reinstalled with `npx skills add decentraland/sdk-skills --all` (see skills-lock.json)
+.claude/skills/
+.agents/skills/
+# Pigeon retopo preview renders (the scripts stay)
+art/kaiju_pigeon/retopo/*.png
+# The art pipeline (Blender, voice and texture scripts) is not published: it holds local machine paths
+art/
+# Local preview launcher (holds machine paths)
+.claude/launch.json
